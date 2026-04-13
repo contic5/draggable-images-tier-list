@@ -1,0 +1,44 @@
+img
+{
+  max-width: 50px;
+  max-height: 50px;
+  float: left;
+}
+body
+{
+    background-color: rgb(168, 168, 168);
+}
+main
+{
+    background-color: rgb(255, 255, 255);
+}
+.tier
+{
+    height: 50px;
+    width: 1000px;
+    padding: 5px;
+    border: 2px solid #aaaaaa;
+    display: block;
+}
+#image_div
+{
+    width: 1000px;
+    padding: 10px;
+    border: 5px solid #aaaaaa;
+}
+.tier_icon
+{
+    width: 100px;
+    height: 40px;
+    border: black solid 4px;
+    display: inline;
+    float: left;
+}
+.flex
+{
+    display: flex;
+}
+.center
+{
+    margin: auto;
+}
